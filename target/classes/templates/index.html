@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org"
+      th:replace="~{fragments/layout :: layout(title='Home', content=~{::content})}">
+<head>
+    <title>Home</title>
+</head>
+<body>
+    <th:block th:fragment="content">
+        <h1 class="text-center">Welcome to the Home Page!</h1>
+        <p class="text-center">You are logged in (if you see this after login).</p>
+        <div class="d-flex justify-content-center gap-2">
+            <a href="/login-form" class="btn btn-outline-primary">Login</a>
+            <a href="/register-form" class="btn btn-outline-secondary">Register</a>
+        </div>
+    </th:block>
+</body>
+</html>
